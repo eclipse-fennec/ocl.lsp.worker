@@ -1,6 +1,6 @@
 {
   "name": "@emfts/ocl.lsp.worker",
-  "version": "0.0.1-next.1",
+  "version": "0.0.1-next.2",
   "description": "Web Worker LSP server for OCL-Langium (Monaco browser integration)",
   "type": "module",
   "main": "dist/worker.js",
